@@ -1,3 +1,14 @@
+# 13/08/2021
+Had some text exchanges with the client to update the requirements. The final requirements can be summarised as:
+The app remembers important details of your relationships (contacts). It reminds you to follow up and makes it easy to follow up with your contacts.
+
+Put it simpler, it is a combination of an address book, notes, to-dos, and calendar in order to have all the relevant in one place.
+
+The goal is to help maintain and grow your relationships with your contacts.
+
+Contacts can be customers, clients, friends, family, and acquaintances.
+
+
 # 10/08/2021
 * Met with the client.
 * Received overall requirements from the client:
