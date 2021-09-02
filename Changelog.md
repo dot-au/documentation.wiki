@@ -2,7 +2,7 @@
 ### Attendees: everyone
 Alice and Wiliam to continue working on the design.
 
-Jeremy and Alfred to work on Sequence Design Diagram.
+Jeremy and Tiande to work on Sequence Design Diagram.
 Anh Pham to work on the Database model and Domain model and Component Diagram.
 
 # 23/08/2021
@@ -16,7 +16,7 @@ Alice and William started designing the main app.
 Alice and William finished the design on the basic functions: authentication, etc.
 A logo was discussed by everyone.
 
-Jemery and Alfred to learn Flutter.
+Jeremy and Tiande to learn Flutter.
 
 Anh Pham to finish the basic structure for the app.
 
