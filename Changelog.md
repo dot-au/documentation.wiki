@@ -6,6 +6,13 @@
 
 # 16/08/2021
 ### Attendees: everyone
+Alice and William finished the design on the basic functions: authentication, etc.
+A logo was discussed by everyone.
+
+Jemery and Alfred to learn Flutter.
+
+Anh Pham to finish the basic structure for the app.
+
 
 # 13/08/2021
 ### Attendees: everyone
