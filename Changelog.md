@@ -1,4 +1,7 @@
+# 
+
 # 13/08/2021
+### Attendees: everyone
 Had some text exchanges with the client to update the requirements. The final requirements can be summarised as:
 The app remembers important details of your relationships (contacts). It reminds you to follow up and makes it easy to follow up with your contacts.
 
@@ -10,6 +13,7 @@ Contacts can be customers, clients, friends, family, and acquaintances.
 
 
 # 10/08/2021
+### Attendees: everyone
 * Met with the client.
 * Received overall requirements from the client:
   * Store information.
