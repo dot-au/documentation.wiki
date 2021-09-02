@@ -1,4 +1,11 @@
-# 
+# 30/08/2021
+### Attendees: everyone
+
+# 23/08/2021
+### Attendees: everyone
+
+# 16/08/2021
+### Attendees: everyone
 
 # 13/08/2021
 ### Attendees: everyone
