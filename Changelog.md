@@ -5,6 +5,8 @@ Alice and Wiliam to continue working on the design.
 Jeremy and Tiande to work on Sequence Design Diagram.
 Anh Pham to work on the Database model and Domain model and Component Diagram.
 
+Jeremy added basic screens according to UI design.
+
 # 23/08/2021
 ### Attendees: everyone
 Tasks are the same as last week. Everyone was catching up.
