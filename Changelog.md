@@ -51,5 +51,5 @@ Contacts can be customers, clients, friends, family, and acquaintances.
 * Discussed what to include in the client's meeting: phone/mobile app? design language?
 * Discussed at a high level what needs to be done.
   * Design: Alice, William
-  * Motivational Model + User Story: Jeremy, Alfred
+  * Motivational Model + User Story: Jeremy, Tiande
   * Architectural Diagram: Billy
