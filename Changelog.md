@@ -1,8 +1,15 @@
 # 30/08/2021
 ### Attendees: everyone
+Alice and Wiliam to continue working on the design.
+
+Jeremy and Alfred to work on Sequence Design Diagram.
+Anh Pham to work on the Database model and Domain model and Component Diagram.
 
 # 23/08/2021
 ### Attendees: everyone
+Tasks are the same as last week. Everyone was catching up.
+
+Alice and William started designing the main app.
 
 # 16/08/2021
 ### Attendees: everyone
