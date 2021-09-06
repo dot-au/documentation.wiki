@@ -1,13 +1,20 @@
 # 06/09/2021
 ### Attendees: everyone
-3:30 - 3:35: Alice talking her design work
+15:45 - 15:50: ## Further development, Task assignment
+Quick review of what we have done
+Discuss what we will do in the sprint 2
+Jeremy talking about calendar pages and will keep finishing the functionalities
+Billy will be responsible for the database setting (Firebase)
+Alice, William and Alfred keep learning the Development tools and will assist Jeremy and Billy in coding part
+William will organise our next meeting with client
 
-15:45 - 15:50: Jeremy talking about calendar pages and will keep finishing the functionalities
+
+recorded by Alfred
 ....
 
 # 30/08/2021
 ### Attendees: everyone
-Alice and Wiliam to continue working on the design.
+Alice and William to continue working on the design.
 
 Jeremy and Tiande to work on Sequence Design Diagram.
 Anh Pham to work on the Database model and Domain model and Component Diagram.
