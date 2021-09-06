@@ -2,10 +2,15 @@
 ### Attendees: everyone
 15:45 - 15:50: ## Further development, Task assignment
 Quick review of what we have done
+
 Discuss what we will do in the sprint 2
+
 Jeremy talking about calendar pages and will keep finishing the functionalities
+
 Billy will be responsible for the database setting (Firebase)
+
 Alice, William and Alfred keep learning the Development tools and will assist Jeremy and Billy in coding part
+
 William will organise our next meeting with client
 
 
