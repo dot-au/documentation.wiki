@@ -1,3 +1,9 @@
+# 06/09/2021
+### Attendees: everyone
+3:30 - 3:35: Alice talking her design work
+....
+....
+
 # 30/08/2021
 ### Attendees: everyone
 Alice and Wiliam to continue working on the design.
