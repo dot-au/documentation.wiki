@@ -1,6 +1,7 @@
 # 06/09/2021
 ### Attendees: everyone
 3:30 - 3:35: Alice talking her design work
+
 15:45 - 15:50: Jeremy talking about calendar pages and will keep finishing the functionalities
 ....
 
