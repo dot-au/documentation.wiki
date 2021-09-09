@@ -1,4 +1,18 @@
-# 09/09/2021
+# 09/09/2021 - Sprint Restro
+### Attendees: everyone
+Everyone was talking about their tasks for the past 3 weeks.
+
+We had effective communication with the client. Our client is satisfied with our work.
+
+- What you did well
+- What could be improved
+- How you can improve
+
+Everyone's tasks were completed on time and were estimated well because the workload was light and tasks were given a lot of time to be done. This might not be the case for the upcoming sprints because we have much more work to do hence it is harder to estimate the amount of time for a task to be done.
+
+
+-- client meeting
+Alfred to be done 
 
 
 # 06/09/2021
