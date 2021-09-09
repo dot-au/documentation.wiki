@@ -2,16 +2,28 @@
 ### Attendees: everyone
 Everyone was talking about their tasks for the past 3 weeks.
 
-We had effective communication with the client. Our client is satisfied with our work.
 
-- What you did well
-- What could be improved
-- How you can improve
+What you did well
+- Everyone's tasks were completed on time
+- Time to complete tasks were estimated well
+- Effective communication with the client
+- Good collaboration
+- Weekly meetings to check up on the progress
 
-Everyone's tasks were completed on time and were estimated well because the workload was light and tasks were given a lot of time to be done. This might not be the case for the upcoming sprints because we have much more work to do hence it is harder to estimate the amount of time for a task to be done.
+
+What could be improved
+- More functionalities needed
+- Better documentation
+
+
+How you can improve
+- More documentation
+- Be more familiar with the functions in flutter
 
 
 -- client meeting
+We had effective communication with the client. Our client is satisfied with our work.
+
 Alfred to be done 
 
 
