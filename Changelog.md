@@ -1,5 +1,6 @@
-# 09/09/2021 - Sprint Restro
+# 09/09/2021 - Sprint Restro and Client Meeting
 ### Attendees: everyone
+20:00 - 20:40
 Everyone was talking about their tasks for the past 3 weeks.
 
 
@@ -22,9 +23,16 @@ How you can improve
 
 
 -- client meeting
-We had effective communication with the client. Our client is satisfied with our work.
+We had effective communication with the client.
 
-Alfred to be done 
+We were showing what we have done so far to our client, including the diagrams, the product and its functionalities. 
+
+Our client was satisfied with our product and gave us some of his thoughts about our current process.
+
+In order to let client better understand our progress, we also shared the Notion to our client.
+
+recorded by Alfred
+
 
 
 # 06/09/2021
