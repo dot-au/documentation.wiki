@@ -31,7 +31,7 @@ Our client was satisfied with our product and gave us some of his thoughts about
 
 In order to let client better understand our progress, we also shared the Notion to our client.
 
-recorded by Alfred
+recorded by Alfred...
 
 
 
