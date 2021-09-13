@@ -1,6 +1,6 @@
 # 09/09/2021 - Sprint Restro and Client Meeting
 ### Attendees: everyone
-20:00 - 20:40
+20:00 - 20:40: 
 Everyone was talking about their tasks for the past 3 weeks.
 
 
