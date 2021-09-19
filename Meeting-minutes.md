@@ -42,17 +42,17 @@ recorded by Alfred...
 # 06/09/2021
 ### Attendees: everyone
 ## Further development, Task assignment
-10 mins   ---Quick review of what we have done  
+10 mins ---everyone--- Quick review of what we have done  
 
-10 mins   ---Discuss what we will do in the sprint 2
+10 mins ---everyone--- Discuss what we will do in the sprint 2
 
-5 mins    ---Jeremy talking about calendar pages and will keep finishing the functionalities
+5 mins  ---Jeremy--- talking about calendar pages and will keep finishing the functionalities
 
-5 mins    ---Billy will be responsible for the database setting (Firebase)
+5 mins  ---Billy--- will be responsible for the database setting (Firebase)
+[Set up firebase](https://flutter.dev/docs/development/data-and-backend/firebase)
+5 mins  ---Alice, William and Alfred--- keep learning the Development tools and will assist Jeremy and Billy in coding part
 
-5 mins    ---Alice, William and Alfred keep learning the Development tools and will assist Jeremy and Billy in coding part
-
-3 mins    ---William will organise our next meeting with client
+3 mins  ---William--- will organise our next meeting with client
 
 
 recorded by Alfred
