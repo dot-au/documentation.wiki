@@ -41,18 +41,18 @@ recorded by Alfred...
 
 # 06/09/2021
 ### Attendees: everyone
-15:45 - 15:50: ## Further development, Task assignment
-Quick review of what we have done
+## Further development, Task assignment
+10 mins   Quick review of what we have done  
 
-Discuss what we will do in the sprint 2
+10 mins   Discuss what we will do in the sprint 2
 
-Jeremy talking about calendar pages and will keep finishing the functionalities
+5 mins    Jeremy talking about calendar pages and will keep finishing the functionalities
 
-Billy will be responsible for the database setting (Firebase)
+5 mins    Billy will be responsible for the database setting (Firebase)
 
-Alice, William and Alfred keep learning the Development tools and will assist Jeremy and Billy in coding part
+5 mins    Alice, William and Alfred keep learning the Development tools and will assist Jeremy and Billy in coding part
 
-William will organise our next meeting with client
+3 mins    William will organise our next meeting with client
 
 
 recorded by Alfred
