@@ -48,7 +48,8 @@ recorded by Alfred...
 
 5 mins  ---Jeremy--- talking about calendar pages and will keep finishing the functionalities
 
-5 mins  ---Billy--- will be responsible for the database setting (Firebase) https://flutter.dev/docs/development/data-and-backend/firebase
+5 mins  ---Billy--- will be responsible for the database setting (Firebase) 
+link with info of firebase setting with flutter  https://flutter.dev/docs/development/data-and-backend/firebase
 
 5 mins  ---Alice, William and Alfred--- keep learning the Development tools and will assist Jeremy and Billy in coding part
 
