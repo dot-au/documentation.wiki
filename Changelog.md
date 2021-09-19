@@ -1,3 +1,5 @@
+
+***
 # 09/09/2021
 ### Attendees: everyone
 20:00 - 20:40: Sprint Restro and Client Meeting
@@ -113,3 +115,5 @@ Contacts can be customers, clients, friends, family, and acquaintances.
   * Design: Alice, William
   * Motivational Model + User Story: Jeremy, Tiande
   * Architectural Diagram: Billy
+***
+> * * 1. > 
